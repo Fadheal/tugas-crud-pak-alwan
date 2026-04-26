@@ -1,0 +1,9 @@
+body {
+    padding: 54px;
+}
+
+.container-table {
+    padding: 10px;
+    border: solid rgb(230, 230, 230) 1px;
+    border-radius: 10px;
+}

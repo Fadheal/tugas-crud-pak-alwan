@@ -1,0 +1,8 @@
+body {
+    padding: 32px;
+}
+
+.container-card {
+    display: flex;
+    gap: 10px;
+}
